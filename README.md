@@ -11,6 +11,8 @@ By day I work in scheduling and payroll at The Ottawa Hospital, where numbers on
 |---|---|---|
 | [Airbnb renovation pricing](https://public.tableau.com/app/profile/dipo.oladimeji/viz/AirbnbPricingShouldaQueensHostRenovate/ShouldSofiaRenovate) | Should a Queens host renovate before listing? | Tableau |
 | [Funding approval model](https://github.com/dxpo/dxpo.github.io/blob/main/projects/grant-approval-model/grant_approval_model.ipynb) | Which funding applications get approved? | Python, pandas, scikit-learn |
+| [Hotel complaints Pareto](https://public.tableau.com/app/profile/dipo.oladimeji/viz/HotelComplaintsWheretoFixFirstPareto/HotelComplaints) | Which complaints should a hotel fix first? | Tableau |
+| [Sales cycle makeover](https://public.tableau.com/app/profile/dipo.oladimeji/viz/SalesCycleWhichChannelMissesthe90-DayGoal/DaystoClose) | Which sales channel misses the 90-day goal? | Tableau |
 | [Northwind sales analysis](https://github.com/dxpo/dxpo.github.io/blob/main/projects/northwind-sql/northwind_sales_analysis.sql) | 25 business questions for a trading company | SQL Server |
 | [Netflix viewing infographic](https://dxpo.github.io/#work) | Do new hits or the back catalogue win viewing hours? | Tableau (team project) |
 
